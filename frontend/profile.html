@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Settings</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <h2>User Settings</h2>
+  <button type="button" onclick="location.href='dashboard.html'">⬅ Back</button>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+  <div class="settings-container">
+
+    <!-- ACCOUNT INFO -->
+    <div class="settings-card">
+      <h3>Account Info</h3>
+      <p>
+        <strong>Username:</strong>
+        <span id="profileUsername"></span>
+      </p>
+    </div>
+
+    <!-- CHANGE PASSWORD -->
+    <div class="settings-card">
+      <h3>Change Password</h3>
+
+      <div class="settings-row">
+        <input
+          type="password"
+          id="oldPassword"
+          placeholder="Current password"
+        >
+
+        <input
+          type="password"
+          id="newPassword"
+          placeholder="New password"
+        >
+
+        <button type="button" onclick="changePassword()">
+          Update
+        </button>
+      </div>
+    </div>
+
+    <!-- APPEARANCE -->
+    <div class="settings-card">
+      <h3>Appearance</h3>
+      <button type="button" onclick="toggleDarkMode()">
+        🌙 Toggle Dark Mode
+      </button>
+    </div>
+
+    <!-- SESSION -->
+    <div class="settings-card">
+      <h3>Session</h3>
+      <button type="button" onclick="logout()">
+        Logout
+      </button>
+    </div>
+
+  </div>
+</div>
+
+<!-- SCRIPTS -->
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+
+<script>
+  // Load user info
+  loadUserProfile();
+
+  // Apply dark mode if enabled
+  if (localStorage.getItem("darkMode") === "true") {
+    document.body.classList.add("dark");
+  }
+</script>
+
+</body>
+</html>

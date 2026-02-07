@@ -1,0 +1,47 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "username": "Akshara",
+            "password": "scrypt:32768:8:1$g7IZKRmAxEKW4oDO$a83d28262b129a2ca5d7466bb6a13b1c5d2ac65e2c74909b2f1ff3ba1623c6e1b0eb3a97f67b97601424a8e35685f3c7f36554d2827c10ca526d4b96fdc6616a"
+        }
+    ],
+    "tasks": [
+        {
+            "id": 1,
+            "title": "drink hot water",
+            "description": "amsjken dhic nhi  vng dv ",
+            "user_id": 1
+        },
+        {
+            "id": 2,
+            "title": "swdff",
+            "description": "amsjken dhic nhi  vng dv ",
+            "user_id": 1
+        },
+        {
+            "id": 3,
+            "title": "homework",
+            "description": "amsjken dhic nhi  vng dv ",
+            "category": "Personal",
+            "completed": true,
+            "user_id": 1
+        },
+        {
+            "id": 4,
+            "title": "work",
+            "description": "amsjken dhic nhi  vng dv",
+            "category": "Inbox",
+            "completed": true,
+            "user_id": 1
+        },
+        {
+            "id": 5,
+            "title": "work",
+            "description": "amsjken dhic nhi  vng dv",
+            "category": "Inbox",
+            "completed": true,
+            "user_id": 1
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Manager</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+  </style>
+</head>
+<body>
+
+<p>Checking login status…</p>
+
+<script>
+  // IMPORTANT:
+  // This runs ONLY ONCE when the page loads
+  // No intervals, no reloads, no loops
+
+  fetch("/check-auth", {
+    credentials: "include"
+  })
+    .then(response => {
+      if (response.ok) {
+        // User is logged in
+        window.location.replace("dashboard.html");
+      } else {
+        // User not logged in
+        window.location.replace("login.html");
+      }
+    })
+    .catch(() => {
+      // Any error → go to login
+      window.location.replace("login.html");
+    });
+</script>
+
+</body>
+</html>
